@@ -1,0 +1,18 @@
+RITU / OPS — SKILLNEXA ASSIGNMENT
+Job ID: wZMM1qTiSJ2i1VQNPdia
+
+Included in this package:
+- Completed React/Vite dashboard source
+- Responsive sidebar/header and KPI cards
+- Monthly completed-revenue chart and order-status snapshot
+- 72-row transaction table with search, status/channel/date filters, sorting and pagination
+- CSV export for the currently filtered rows
+- README, brand guidance, feature requirements and data dictionary
+
+Verification status:
+- Source files and supplied fixture JSON were inspected.
+- npm install was attempted in the available environment but did not finish before the execution time limit. Therefore npm run build and browser checks have NOT been verified here.
+- ACCEPTANCE_TEST_LOG.csv intentionally remains NOT_TESTED. Run the checks locally and record genuine results before submission.
+- GitHub repository and live deployment have NOT been created. Push this folder to GitHub and deploy the Vite project to Vercel or Netlify; add those real URLs to the SkillNexa submission.
+
+Data is demonstration fixture data only. The app does not connect to a live backend. Navigation destinations other than Overview are placeholders as described in README.md.

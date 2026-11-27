@@ -1,0 +1,9 @@
+{
+  "currency": "INR",
+  "report_period": "2026-08-01 through 2026-11-15",
+  "completed_revenue_inr": 60758,
+  "completed_orders": 38,
+  "units_sold": 92,
+  "average_order_value_inr": 1598.89,
+  "pending_orders": 15
+}
